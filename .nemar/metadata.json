@@ -1,0 +1,86 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Draulio Araujo": {},
+    "Fernanda Palhano-Fontes": {},
+    "Katia Andrade": {},
+    "Sergio Mota-Rolim": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.26180/23904699.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1017/S0033291718001356",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001347",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001347",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Brain Institute - Federal University of Rio Grande do Norte",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "80.32 GB (43 files)"
+  ],
+  "formats": [
+    ".edf",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv"
+  ],
+  "description": "Curated BIDS-EEG release of DREAM Database Set 14, containing 41 unpreprocessed full-night polysomnography recordings (1000 Hz, 32 channels) from healthy control participants at the Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. Recordings include EEG, EOG, EMG and ECG channels, with awakening-based dream experience classification and final pre-awakening sleep stage in participant metadata. Sleep-stage annotations were extracted into event tables and headers were anonymised.",
+  "methods_description": "Continuous overnight polysomnography was recorded at 1000 Hz with Brain Products amplifiers and a 32-channel EASYCAP (FCz reference). Channels comprised 25 EEG, 2 EOG, 3 EMG and 2 ECG channels. Each session began with artifact-calibration cues, four cycles of 20 s eyes open / 40 s eyes closed, and 5 minutes of awake eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00, followed by a dream report.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "Sleep",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+    },
+    {
+      "term": "dream experience"
+    },
+    {
+      "term": "healthy controls"
+    },
+    {
+      "term": "REM sleep"
+    },
+    {
+      "term": "full-night recording"
+    },
+    {
+      "term": "provoked awakening"
+    }
+  ],
+  "source_hash": "f36ed78ed109865923f19399f7311a356a65ed68bde2e542cecf0fae1c830a2d"
+}
