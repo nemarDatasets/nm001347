@@ -1,0 +1,38 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier (sub-01 through sub-41) matching Subject ID 1..41 in upstream Records.csv."
+  },
+  "case_id": {
+    "Description": "Upstream DREAM sample Case ID (J1..J25 and O1..O24 in Records.csv; pre-dosing baseline night)."
+  },
+  "age": {
+    "Description": "Participant age in years from upstream Records.csv.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Biological sex from upstream Records.csv.",
+    "Levels": {
+      "M": "male",
+      "F": "female",
+      "O": "other"
+    }
+  },
+  "dream_experience": {
+    "Description": "DREAM report classification upon provoked morning awakening (~06:00 local time) from upstream Records.csv.",
+    "Levels": {
+      "experience": "Dream experience recalled and reported upon awakening (Records.csv code 2).",
+      "experience_without_recall": "White dream / experience without content recall (Records.csv code 1).",
+      "no_experience": "No dream experience reported upon awakening (Records.csv code 0)."
+    }
+  },
+  "last_sleep_stage": {
+    "Description": "Scored sleep stage of the final epoch immediately preceding morning awakening from upstream Records.csv.",
+    "Levels": {
+      "Wake": "Wakefulness (stage 0)",
+      "N1": "NREM stage 1 sleep (stage 1)",
+      "N2": "NREM stage 2 sleep (stage 2)",
+      "N3": "NREM stage 3 slow-wave sleep (stage 3)",
+      "REM": "Rapid eye movement sleep (stage 5)"
+    }
+  }
+}

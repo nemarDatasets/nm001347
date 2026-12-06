@@ -1,0 +1,23 @@
+{
+  "TaskName": "sleep",
+  "TaskDescription": "Full-night polysomnographic sleep EEG+EOG+EMG+ECG recording preceded by eye/blink/chewing artifact calibration, four cycles of 20 s Eyes Open / 40 s Eyes Closed, and 5 minutes of awake Eyes Closed rest, followed by whole-night sleep until provoked awakening at ~06:00 local time for DREAM mentation reporting (DREAM Database Set 14, Onofre Lopes University Hospital, UFRN).",
+  "Manufacturer": "Brain Products",
+  "CapManufacturer": "EASYCAP",
+  "InstitutionName": "Onofre Lopes University Hospital (HUOL), Federal University of Rio Grande do Norte",
+  "InstitutionAddress": "Natal, RN, Brazil",
+  "PowerLineFrequency": 60,
+  "SamplingFrequency": 1000.0,
+  "EEGPlacementScheme": "10-20",
+  "EEGReference": "FCz",
+  "EEGGround": "n/a",
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 30280.425,
+  "EEGChannelCount": 25,
+  "EOGChannelCount": 2,
+  "ECGChannelCount": 2,
+  "EMGChannelCount": 3,
+  "MiscChannelCount": 1,
+  "TriggerChannelCount": 0
+}

@@ -1,0 +1,52 @@
+{
+  "onset": {
+    "Description": "Event onset in seconds relative to start of the recording.",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Event duration in seconds.",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Annotation string extracted from the EDF+ Time-stamped Annotations Lists (TAL) channel.",
+    "Levels": {
+      "ACORDADO": "EDF+ annotation marker 'ACORDADO' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "ACORDAR": "EDF+ annotation marker 'ACORDAR' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "AJEITANDO_M2": "EDF+ annotation marker 'AJEITANDO_M2' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "APROVEITAR_QUE_ACORDOU_E_AJEITAR_TERRA_E_REFERENCIA": "EDF+ annotation marker 'APROVEITAR_QUE_ACORDOU_E_AJEITAR_TERRA_E_REFERENCIA' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "APROVEITAR_QUE_ELE_ACORDOU_E_TENTANDO_MELHORAR_TERRA_E_M1": "EDF+ annotation marker 'APROVEITAR_QUE_ELE_ACORDOU_E_TENTANDO_MELHORAR_TERRA_E_M1' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "B": "EDF+ annotation marker 'B' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "BR": "EDF+ annotation marker 'BR' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "COMECAR_DE_NOVO_PQ_ELE_ESPIRROU": "EDF+ annotation marker 'COMECAR_DE_NOVO_PQ_ELE_ESPIRROU' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "DESPERTAR": "EDF+ annotation marker 'DESPERTAR' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "DORMIR": "EDF+ annotation marker 'DORMIR' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "E": "EDF+ annotation marker 'E' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "END": "EDF+ annotation marker 'END' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "END_-_ERRO_NO_FINAL": "EDF+ annotation marker 'END_-_ERRO_NO_FINAL' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "ESQUECI_DE_ANOTAR_=_FOF_A_4_MINUTOS_ATRAS": "EDF+ annotation marker 'ESQUECI_DE_ANOTAR_=_FOF_A_4_MINUTOS_ATRAS' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "F": "EDF+ annotation marker 'F' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "FIM": "EDF+ annotation marker 'FIM' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "FOF": "EDF+ annotation marker 'FOF' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "IOF": "EDF+ annotation marker 'IOF' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "IOF_=_REPETIR_10MIN_POR_CAUSA_DE_INTERRUPCAO_DEMORADA": "EDF+ annotation marker 'IOF_=_REPETIR_10MIN_POR_CAUSA_DE_INTERRUPCAO_DEMORADA' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "L": "EDF+ annotation marker 'L' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "MC": "EDF+ annotation marker 'MC' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "MH": "Pre-sleep calibration cue: horizontal eye movements (artifact recognition task).",
+      "MS": "EDF+ annotation marker 'MS' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "MV": "Pre-sleep calibration cue: vertical eye movements (artifact recognition task).",
+      "OA": "EDF+ annotation marker 'OA' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "OF": "EDF+ annotation marker 'OF' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "P": "Pre-sleep calibration cue: voluntary eye blinking (Portuguese 'piscar').",
+      "PD": "EDF+ annotation marker 'PD' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "RECOMECO_DO_TESTE": "EDF+ annotation marker 'RECOMECO_DO_TESTE' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "RP": "EDF+ annotation marker 'RP' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "START": "EDF+ annotation marker 'START' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "T": "EDF+ annotation marker 'T' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "VAMOS_REPETIR_O_PROTOCOLO_BASAL_DE_OA_OF": "EDF+ annotation marker 'VAMOS_REPETIR_O_PROTOCOLO_BASAL_DE_OA_OF' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "br": "EDF+ annotation marker 'br' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "mv": "EDF+ annotation marker 'mv' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "recorder": "EDF+ annotation marker 'recorder' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep.",
+      "start": "EDF+ annotation marker 'start' recorded during pre-sleep calibration, eyes-open/eyes-closed rest, or overnight sleep."
+    }
+  }
+}
