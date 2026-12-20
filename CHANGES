@@ -1,3 +1,6 @@
+1.0.2	2026-12-20
+	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
+
 1.0.1	2026-12-20
 	- Removed abridged 337-byte root LICENSE stub so License "CC-BY-4.0" in dataset_description.json stands cleanly for official CC-BY-4.0 legal text at publication.
 	- Renamed README to README.md, added Directory layout section, and documented that all 37 unique EDF+ TAL annotation labels are Portuguese sleep-protocol/technician notes containing no participant names.
