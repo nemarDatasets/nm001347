@@ -1,12 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Brain Institute - Federal University of Rio Grande do Norte",
+  "description": "A BIDS-EEG curation of DREAM Database Set 14, containing 41 unpreprocessed full-night polysomnography recordings (1000 Hz, 32 channels) from healthy participants, recorded at Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. The dataset includes EEG, EOG, EMG and ECG channels, annotation-derived event tables, and participant metadata such as age, sex, and morning dream-experience classification. Recordings end with provoked awakenings followed by dream reports, supporting research on dreaming and sleep physiology.",
+  "methods_description": "Continuous 1000 Hz recordings were acquired with a Brain Products amplifier and a 32-channel EASYCAP (FCz reference). Channels comprised 25 EEG, 2 EOG, 3 EMG and 2 ECG channels plus an EDF annotation channel. Each session began with artifact-calibration cues, four cycles of 20 s eyes open and 40 s eyes closed, and 5 minutes of eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00. EDF+ headers were anonymised and annotations were extracted into BIDS events tables.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Draulio Araujo": {},
     "Fernanda Palhano-Fontes": {},
     "Katia Andrade": {},
     "Sergio Mota-Rolim": {}
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "polysomnography"
+    },
+    {
+      "term": "sleep"
+    },
+    {
+      "term": "dreaming"
+    },
+    {
+      "term": "dream experience"
+    },
+    {
+      "term": "healthy controls"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.26180/23904699.v1",
@@ -29,14 +54,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Brain Institute - Federal University of Rio Grande do Norte",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "80.32 GB (43 files)"
   ],
@@ -45,42 +67,8 @@
     ".html",
     ".json",
     ".md",
-    ".tsv"
+    ".tsv",
+    ".yml"
   ],
-  "description": "Curated BIDS-EEG release of DREAM Database Set 14, containing 41 unpreprocessed full-night polysomnography recordings (1000 Hz, 32 channels) from healthy control participants at the Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. Recordings include EEG, EOG, EMG and ECG channels, with awakening-based dream experience classification and final pre-awakening sleep stage in participant metadata. Sleep-stage annotations were extracted into event tables and headers were anonymised.",
-  "methods_description": "Continuous overnight polysomnography was recorded at 1000 Hz with Brain Products amplifiers and a 32-channel EASYCAP (FCz reference). Channels comprised 25 EEG, 2 EOG, 3 EMG and 2 ECG channels. Each session began with artifact-calibration cues, four cycles of 20 s eyes open / 40 s eyes closed, and 5 minutes of awake eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00, followed by a dream report.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "polysomnography"
-    },
-    {
-      "term": "Sleep",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
-    },
-    {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
-    },
-    {
-      "term": "dream experience"
-    },
-    {
-      "term": "healthy controls"
-    },
-    {
-      "term": "REM sleep"
-    },
-    {
-      "term": "full-night recording"
-    },
-    {
-      "term": "provoked awakening"
-    }
-  ],
-  "source_hash": "f36ed78ed109865923f19399f7311a356a65ed68bde2e542cecf0fae1c830a2d"
+  "source_hash": "0b1c5006399ed94892a874128186b7cac0be43eec1e60662d85b8e57908a02d9"
 }
