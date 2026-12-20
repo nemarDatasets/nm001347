@@ -20,3 +20,12 @@ Curated BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) release of **Dream EEG and 
 - **Associated publication:** Palhano-Fontes et al. (2019, *Psychological Medicine*, `https://doi.org/10.1017/S0033291718001356`).
 - **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`).
 - **Ethics approvals (`EthicsApprovals`):** `"The University Hospital Research Ethics Committee approved the study (# 579.479), and all subjects provided written informed consent before participation."` (verbatim in both upstream `ExperimentalDescription.txt` and *Materials and methods — Study design and participants* of Palhano-Fontes et al., 2019, `https://doi.org/10.1017/S0033291718001356`).
+
+
+## Directory layout
+
+- `sub-01/` .. `sub-41/` (`41` subjects): Each subject directory contains `eeg/sub-XX_task-sleep_eeg.edf` (1000 Hz 32-ch PSG EDF+), `_eeg.json`, `_channels.tsv`, and `_events.tsv`.
+- `participants.tsv`, `participants.json`: Participant demographics and dream-experience classification for all `41` subjects.
+- `task-sleep_events.json`: Event descriptions; all 37 unique EDF+ TAL annotation strings are Portuguese sleep-protocol and technician calibration notes containing no participant names or direct identifiers.
+- `derivatives/neuralreport/`: 4-file NeuralReport QC summary across all `41` recordings (`374.09` h).
+- `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.

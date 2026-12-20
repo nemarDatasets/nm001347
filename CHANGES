@@ -1,2 +1,6 @@
+1.0.1	2026-12-20
+	- Removed abridged 337-byte root LICENSE stub so License "CC-BY-4.0" in dataset_description.json stands cleanly for official CC-BY-4.0 legal text at publication.
+	- Renamed README to README.md, added Directory layout section, and documented that all 37 unique EDF+ TAL annotation labels are Portuguese sleep-protocol/technician notes containing no participant names.
+
 1.0.0 2026-12-06
   - Initial curated BIDS-EEG release of DREAM Database Set 14 (10.26180/23904699.v1, Version 1, CC-BY-4.0): 41 healthy adults, 41 unpreprocessed full-night 1000 Hz 32-channel Brain Products / EASYCAP sleep PSG EDF+ recordings (374.091077 h) with anonymised EDF+ headers, TAL events.tsv tables, Records.csv participant metadata, and derivatives/neuralreport QC. (report.html tracked directly in git).
