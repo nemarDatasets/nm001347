@@ -1,3 +1,6 @@
+1.0.4	2026-12-25
+	- Reworded the GeneratedBy name in dataset_description.json.
+
 1.0.3	2026-12-25
 	- Removed the upstream case code column from participants.tsv and participants.json, and the matching text from README.md.
 	- Added a Source section to README.md, corrected the physiological channel count in the de-identification note to 32, and documented the automatic New Segment marker in the EDF+ annotation channel.
