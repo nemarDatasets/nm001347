@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Brain Institute - Federal University of Rio Grande do Norte",
-  "description": "A BIDS-EEG curation of DREAM Database Set 14, comprising 41 unpreprocessed full-night polysomnography recordings (about 374 hours) from healthy participants at the Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. Recordings were made at 1000 Hz with 32 channels (EEG, EOG, EMG, ECG). Each recording comes with sleep-protocol annotations and participant metadata, including the morning dream-experience classification and the final pre-awakening sleep stage. The dataset supports research on sleep and dreaming.",
-  "methods_description": "Continuous 1000 Hz recordings were made with a Brain Products amplifier and a 32-channel EASYCAP, with FCz as reference. They include 25 scalp/mastoid EEG, 2 EOG, 3 EMG and 2 ECG channels. Each session began with artifact-calibration cues, four cycles of 20 s eyes open and 40 s eyes closed, and 5 minutes of awake eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00, followed by a dream report. EDF+ headers were anonymised and the annotations were extracted into BIDS event tables.",
+  "description": "A BIDS-EEG curation of DREAM Database Set 14, comprising 41 unpreprocessed full-night polysomnography recordings (about 374 hours) from healthy participants. Recordings were made at the Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. They were sampled at 1000 Hz with 32 physiological channels (EEG, EOG, EMG, ECG) plus an annotation channel. Participants were awakened in the morning and classified by whether they reported a dream experience, and the dataset includes participant metadata and sleep annotation event tables.",
+  "methods_description": "Full-night baseline polysomnography was recorded at 1000 Hz with a Brain Products amplifier and a 32-channel EASYCAP, referenced to FCz. Each session began with artifact-calibration cues, four cycles of 20 s eyes open and 40 s eyes closed, and 5 minutes of eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00. EDF+ headers were anonymised, and annotations were extracted into BIDS events tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,10 +30,10 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
     },
     {
-      "term": "full-night sleep recording"
+      "term": "REM sleep"
     },
     {
-      "term": "REM sleep"
+      "term": "dream experience"
     }
   ],
   "related_identifiers": [
@@ -74,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "a21257d8c17f764fb685e6c155737523e73110aae09fe8dbd711f194e87f4191"
+  "source_hash": "edf3e89b20108ead816dc9889a5641fce1f4730089944451bdcb8d18e73db956"
 }
