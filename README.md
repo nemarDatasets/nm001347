@@ -24,7 +24,7 @@ Curated BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) release of **Dream EEG and 
 
 ## Directory layout
 
-- `sub-01/` .. `sub-41/` (`41` subjects): Each subject directory contains `eeg/sub-XX_task-sleep_eeg.edf` (1000 Hz 32-ch PSG EDF+), `_eeg.json`, `_channels.tsv`, and `_events.tsv`.
+- `sub-01/` .. `sub-41/` (`41` subjects): Each subject directory contains `eeg/sub-XX_task-sleep_eeg.edf` (1000 Hz EDF+ with 32 physiological channels plus 1 EDF+ annotation channel, 33 total channels), `_eeg.json`, `_channels.tsv`, and `_events.tsv`.
 - `participants.tsv`, `participants.json`: Participant demographics and dream-experience classification for all `41` subjects.
 - `task-sleep_events.json`: Event descriptions; all 37 unique EDF+ TAL annotation strings are Portuguese sleep-protocol and technician calibration notes containing no participant names or direct identifiers.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary across all `41` recordings (`374.09` h).
