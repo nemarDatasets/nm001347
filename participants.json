@@ -1,9 +1,6 @@
 {
   "participant_id": {
-    "Description": "Participant identifier (sub-01 through sub-41) matching Subject ID 1..41 in upstream Records.csv."
-  },
-  "case_id": {
-    "Description": "Upstream DREAM sample Case ID (J1..J25 and O1..O24 in Records.csv; pre-dosing baseline night)."
+    "Description": "Participant identifier (sub-01 through sub-41)."
   },
   "age": {
     "Description": "Participant age in years from upstream Records.csv.",

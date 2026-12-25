@@ -1,3 +1,8 @@
+1.0.3	2026-12-25
+	- Removed the upstream case code column from participants.tsv and participants.json, and the matching text from README.md.
+	- Added a Source section to README.md, corrected the physiological channel count in the de-identification note to 32, and documented the automatic New Segment marker in the EDF+ annotation channel.
+	- Added .gitattributes so that text files and the quality-control report stay in regular Git.
+
 1.0.2	2026-12-20
 	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
 

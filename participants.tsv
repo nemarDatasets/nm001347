@@ -1,42 +1,42 @@
-participant_id	case_id	age	sex	dream_experience	last_sleep_stage
-sub-01	J1	28	M	experience	N1
-sub-02	J2	46	M	experience	N2
-sub-03	J3	37	M	no_experience	N2
-sub-04	J4	35	F	experience	REM
-sub-05	J5	27	M	no_experience	N2
-sub-06	J6	58	F	no_experience	REM
-sub-07	J8	32	M	experience	N2
-sub-08	J10	30	F	experience	REM
-sub-09	J11	28	F	no_experience	N1
-sub-10	J12	27	F	no_experience	N2
-sub-11	J13	25	F	experience	REM
-sub-12	J14	27	M	experience	REM
-sub-13	J16	23	M	experience	N2
-sub-14	J17	50	M	no_experience	REM
-sub-15	J18	20	M	no_experience	REM
-sub-16	J19	37	F	experience	N2
-sub-17	J20	25	M	experience	N2
-sub-18	J21	34	F	no_experience	N2
-sub-19	J22	28	M	no_experience	N2
-sub-20	J24	24	F	experience	REM
-sub-21	J25	31	F	no_experience	REM
-sub-22	O1	n/a	M	no_experience	REM
-sub-23	O2	39	M	no_experience	REM
-sub-24	O3	48	M	experience	REM
-sub-25	O4	55	M	experience	REM
-sub-26	O5	20	M	no_experience	REM
-sub-27	O6	23	F	experience	N2
-sub-28	O8	26	M	experience	REM
-sub-29	O9	35	F	experience	N2
-sub-30	O10	33	M	experience	REM
-sub-31	O11	26	F	experience	REM
-sub-32	O12	48	F	experience	N2
-sub-33	O13	23	F	experience	REM
-sub-34	O14	24	F	experience	N1
-sub-35	O15	23	M	experience	REM
-sub-36	O16	24	F	experience	N2
-sub-37	O17	23	M	experience	REM
-sub-38	O19	26	M	no_experience	N2
-sub-39	O20	26	F	no_experience	N2
-sub-40	O23	25	M	no_experience	N1
-sub-41	O24	39	F	experience	N1
+participant_id	age	sex	dream_experience	last_sleep_stage
+sub-01	28	M	experience	N1
+sub-02	46	M	experience	N2
+sub-03	37	M	no_experience	N2
+sub-04	35	F	experience	REM
+sub-05	27	M	no_experience	N2
+sub-06	58	F	no_experience	REM
+sub-07	32	M	experience	N2
+sub-08	30	F	experience	REM
+sub-09	28	F	no_experience	N1
+sub-10	27	F	no_experience	N2
+sub-11	25	F	experience	REM
+sub-12	27	M	experience	REM
+sub-13	23	M	experience	N2
+sub-14	50	M	no_experience	REM
+sub-15	20	M	no_experience	REM
+sub-16	37	F	experience	N2
+sub-17	25	M	experience	N2
+sub-18	34	F	no_experience	N2
+sub-19	28	M	no_experience	N2
+sub-20	24	F	experience	REM
+sub-21	31	F	no_experience	REM
+sub-22	n/a	M	no_experience	REM
+sub-23	39	M	no_experience	REM
+sub-24	48	M	experience	REM
+sub-25	55	M	experience	REM
+sub-26	20	M	no_experience	REM
+sub-27	23	F	experience	N2
+sub-28	26	M	experience	REM
+sub-29	35	F	experience	N2
+sub-30	33	M	experience	REM
+sub-31	26	F	experience	REM
+sub-32	48	F	experience	N2
+sub-33	23	F	experience	REM
+sub-34	24	F	experience	N1
+sub-35	23	M	experience	REM
+sub-36	24	F	experience	N2
+sub-37	23	M	experience	REM
+sub-38	26	M	no_experience	N2
+sub-39	26	F	no_experience	N2
+sub-40	25	M	no_experience	N1
+sub-41	39	F	experience	N1
