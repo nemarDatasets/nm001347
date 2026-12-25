@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Brain Institute - Federal University of Rio Grande do Norte",
-  "description": "A BIDS-EEG curation of DREAM Database Set 14, comprising 41 unpreprocessed full-night polysomnography recordings (about 374 hours) from healthy participants. Recordings were made at the Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. They were sampled at 1000 Hz with 32 physiological channels (EEG, EOG, EMG, ECG) plus an annotation channel. Participants were awakened in the morning and classified by whether they reported a dream experience, and the dataset includes participant metadata and sleep annotation event tables.",
-  "methods_description": "Full-night baseline polysomnography was recorded at 1000 Hz with a Brain Products amplifier and a 32-channel EASYCAP, referenced to FCz. Each session began with artifact-calibration cues, four cycles of 20 s eyes open and 40 s eyes closed, and 5 minutes of eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00. EDF+ headers were anonymised, and annotations were extracted into BIDS events tables.",
+  "description": "Full-night polysomnography (PSG) recordings from 41 healthy adult control participants, curated into BIDS-EEG from DREAM Database Set 14 at the Brain Institute, Federal University of Rio Grande do Norte. The recordings are baseline, pre-dosing recordings made before any experimental dosing. Unpreprocessed 1000 Hz EDF+ recordings include 25 EEG, 2 EOG, 3 EMG and 2 ECG channels, with sleep-stage annotations and morning dream-experience classification (experience vs. no experience) after provoked awakening. The dataset supports research on dreaming, sleep physiology and mentation.",
+  "methods_description": "Baseline overnight PSG was recorded with Brain Products amplifiers and a 32-channel EASYCAP at 1000 Hz (FCz reference). Each session began with artifact-calibration cues, four cycles of 20 s eyes open / 40 s eyes closed, and 5 min of awake eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00, followed by a dream report. EDF+ headers were anonymised and annotations were extracted into events tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,15 +25,21 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D012890"
     },
     {
-      "term": "Dreams",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004325"
+      "term": "dreaming"
     },
     {
       "term": "REM sleep"
     },
     {
       "term": "dream experience"
+    },
+    {
+      "term": "Dreams",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Polysomnography",
+      "subject_scheme": "MeSH"
     }
   ],
   "related_identifiers": [
@@ -74,5 +80,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "edf3e89b20108ead816dc9889a5641fce1f4730089944451bdcb8d18e73db956"
+  "source_hash": "32fd5efe2f4373559a993086570e69f19053e35a1afee902b6dac2cd90d34862"
 }
