@@ -34,3 +34,7 @@ Curated BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) release of **Dream EEG and 
 - `task-sleep_events.json`: Event descriptions; the `37` labels in the events tables are short protocol codes and Portuguese technician notes. Together with the automatic `New Segment` marker they are all `38` distinct annotation texts in the `41` EDF+ files, and none contains a person's name or other direct identifier.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary across all `41` recordings (`374.09` h).
 - `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+
+## Signal Quality Check
+
+All 41 EDF recordings were scanned for flat/zero-signal channels. One channel (`Oz` in `sub-18/eeg/sub-18_task-sleep_eeg.edf`) has constant zero signal across the recording and is marked `bad` in `sub-18/eeg/sub-18_task-sleep_channels.tsv`.

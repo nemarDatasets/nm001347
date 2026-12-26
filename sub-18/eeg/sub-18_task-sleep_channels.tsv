@@ -1,34 +1,34 @@
-name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status
-Fp1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-Fp2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-F3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-F4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-C3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-C4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-P3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-P4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-O1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-O2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-F7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-F8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-T7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-T8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-P7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-P8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-Fz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-Cz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-Pz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-Oz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-FT9	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-FT10	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-M1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-M2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-FPz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good
-E1	EOG	uV	n/a	n/a	Electrooculogram electrode	1000.0	good
-E2	EOG	uV	n/a	n/a	Electrooculogram electrode	1000.0	good
-EMG1	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good
-EMG2	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good
-EMG3	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good
-ECG1	ECG	uV	n/a	n/a	Electrocardiogram electrode	1000.0	good
-ECG2	ECG	uV	n/a	n/a	Electrocardiogram electrode	1000.0	good
-EDF Annotations	MISC	n/a	n/a	n/a	EDF+ Time-stamped Annotations Lists (TAL) channel	15.6413	good
+name	type	units	low_cutoff	high_cutoff	description	sampling_frequency	status	status_description
+Fp1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+Fp2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+F3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+F4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+C3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+C4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+P3	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+P4	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+O1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+O2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+F7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+F8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+T7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+T8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+P7	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+P8	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+Fz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+Cz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+Pz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+Oz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	bad	constant zero signal across recording
+FT9	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+FT10	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+M1	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+M2	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+FPz	EEG	uV	n/a	n/a	Scalp/mastoid EEG electrode (EASYCAP 32-channel montage, FCz reference)	1000.0	good	n/a
+E1	EOG	uV	n/a	n/a	Electrooculogram electrode	1000.0	good	n/a
+E2	EOG	uV	n/a	n/a	Electrooculogram electrode	1000.0	good	n/a
+EMG1	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good	n/a
+EMG2	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good	n/a
+EMG3	EMG	uV	n/a	n/a	Electromyogram electrode	1000.0	good	n/a
+ECG1	ECG	uV	n/a	n/a	Electrocardiogram electrode	1000.0	good	n/a
+ECG2	ECG	uV	n/a	n/a	Electrocardiogram electrode	1000.0	good	n/a
+EDF Annotations	MISC	n/a	n/a	n/a	EDF+ Time-stamped Annotations Lists (TAL) channel	15.6413	good	n/a
