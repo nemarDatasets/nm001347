@@ -24,7 +24,7 @@ Curated BIDS-EEG (`BIDS 1.10.0`, `DatasetType: raw`) release of **Dream EEG and 
 - **Source dataset (`SourceDatasets` / `Authors`):** Draulio Araujo, Fernanda Palhano-Fontes, Katia Andrade, & Sergio Mota-Rolim (2023). *Brain Institute - Federal University of Rio Grande do Norte* (`Version 1`). Monash Bridges / DREAM Database Set 14, `https://doi.org/10.26180/23904699.v1`.
 - **Associated publication:** Palhano-Fontes et al. (2019, *Psychological Medicine*, `https://doi.org/10.1017/S0033291718001356`).
 - **Licence:** `CC-BY-4.0` (Creative Commons Attribution 4.0 International; see `LICENSE`).
-- **Ethics approvals (`EthicsApprovals`):** `"The University Hospital Research Ethics Committee approved the study (# 579.479), and all subjects provided written informed consent before participation."` (verbatim in both upstream `ExperimentalDescription.txt` and *Materials and methods — Study design and participants* of Palhano-Fontes et al., 2019, `https://doi.org/10.1017/S0033291718001356`).
+- **Ethics approvals (`EthicsApprovals`):** `"The University Hospital Research Ethics Committee approved the study (# 579.479), and all subjects provided written informed consent before participation."` (verbatim in both upstream `ExperimentalDescription.txt` and *Materials and methods — Study design and participants* of Palhano-Fontes et al., 2019, `https://doi.org/10.1017/S0033291718001356`). This approval covers all `41` healthy control participants (`sub-01`–`sub-41`) included in this release.
 
 
 ## Directory layout
