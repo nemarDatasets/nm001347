@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Brain Institute - Federal University of Rio Grande do Norte",
-  "description": "Full-night polysomnography (PSG) recordings from 41 healthy adults, curated into BIDS-EEG from DREAM Database Set 14 and recorded at Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. Unpreprocessed 1000 Hz EDF+ files include 25 scalp/mastoid EEG, 2 EOG, 3 EMG and 2 ECG channels, with sleep annotations extracted into event tables. Participant metadata include age, sex, and morning dream-experience classification following provoked awakening.",
-  "methods_description": "Continuous 1000 Hz recordings with Brain Products amplifiers and a 32-channel EASYCAP (FCz reference). Each session began with artifact-calibration cues, four cycles of 20 s eyes open / 40 s eyes closed, and 5 minutes of awake eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00, followed by a dream report. EDF+ headers were anonymised and annotations were extracted into TSV event tables.",
+  "description": "A BIDS-EEG curation of DREAM Database Set 14, containing 41 unpreprocessed full-night baseline polysomnography recordings (1000 Hz, 32 physiological channels including EEG, EOG, EMG and ECG) from 41 healthy participants recorded at Onofre Lopes University Hospital, Federal University of Rio Grande do Norte, Brazil. Participants were awakened in the morning and classified by whether they reported a dream experience. Participant metadata, sleep-stage annotations and automated quality-control reports are included.",
+  "methods_description": "Continuous overnight polysomnography was recorded at 1000 Hz with a Brain Products amplifier and a 32-channel EASYCAP (FCz reference). Each session began with artifact-calibration cues, four cycles of 20 s eyes open and 40 s eyes closed, and 5 minutes of eyes-closed rest. Participants then slept overnight until a provoked awakening at about 06:00. EDF+ headers were anonymised and annotations were extracted into events tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -14,14 +14,10 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "Polysomnography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D011188"
+      "term": "polysomnography"
     },
     {
       "term": "Sleep",
@@ -37,7 +33,10 @@
       "term": "REM sleep"
     },
     {
-      "term": "dream experience"
+      "term": "dream mentation"
+    },
+    {
+      "term": "healthy controls"
     }
   ],
   "related_identifiers": [
@@ -68,7 +67,7 @@
     "eeg"
   ],
   "sizes": [
-    "80.32 GB (43 files)"
+    "80.32 GB (42 files)"
   ],
   "formats": [
     ".edf",
@@ -78,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "4493fac163ae4372550b71c29b32c5b840e73b97ea704908a99f0fb2c03abed1"
+  "source_hash": "5149387aa2c1c939559ac97a41f7da5fc358fbf50407e78b6aba4d6c8a3d5a67"
 }
