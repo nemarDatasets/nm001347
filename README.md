@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001347-blue)](https://doi.org/10.82901/nemar.nm001347)
+
 # Brain Institute - Federal University of Rio Grande do Norte
 
 ## Overview
