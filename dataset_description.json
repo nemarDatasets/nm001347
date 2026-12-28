@@ -30,5 +30,6 @@
       "Name": "DREAM EDF+ BIDS curation",
       "Description": "Curated the 41 unpreprocessed full-night 1000 Hz 32-channel sleep PSG EDF+ recordings from DREAM Database Set 14 (10.26180/23904699.v1) into BIDS-EEG with anonymised EDF+ headers, TAL event tables, Records.csv participant metadata, and NeuralReport QC."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001347"
 }
